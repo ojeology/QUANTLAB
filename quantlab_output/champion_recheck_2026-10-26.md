@@ -48,3 +48,16 @@ holds in both directions: no despair at 0.91, no premature resume at 0.98.
 Trajectory 0.91 -> 0.97 -> 0.98 -> 0.92: the recovery rolled back (-3.9R on 15 trades since Nov 4).
 2026 YTD +23.0R PF@c 1.21. Kill-switch vindicated again: the bleed happened at zero capital risk.
 Jan-1 quarterly checkpoint unchanged; gate needs a real recovery, not one trade.
+
+
+## RETEST — 2026-11-25: GATE FLIPS TO PASS — 6-mo PF@c = 1.00 (+0.3R, n=102)
+Trajectory: 0.91 → 0.97 → 0.98 → 0.92 → **1.00**. 13 completed trades landed since the Nov-23
+refresh; 3 entered after Nov 23 (+1.9R). 2026 YTD: +26.3R (n=210, PF@c 1.22).
+TWO HONEST CAVEATS before anyone touches capital:
+1. KNIFE-EDGE: +0.3R net over 102 trades is one average trade from either side. A monitor at 1.00
+   is not evidence of recovery; it is the absence of evidence of failure.
+2. WINDOW ARITHMETIC: 25 pre-Jul-2026 trades (−15.6R) are still inside the 6-mo window and roll
+   OUT through December — a mechanical tailwind for the Jan-1 reading that is not fresh edge.
+RULING per the amended re-entry rule: the quarterly checkpoint (Jan-1) decides, NOT intramonth
+gate flips. Champion STAYS BENCHED at 0 capital. The checkpoint now arrives with the gate green —
+the best possible setup it has ever had.

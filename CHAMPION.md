@@ -205,3 +205,7 @@ Precursor atlas (56 coins, 1.09M coin-hours): compression states ANTI-predict 24
 
 ## UPDATE 2026-11-04: retest — HALT 0.98 (gate 1.0), +2.8R while benched, YTD +28.2R PF@c 1.28
 Scheduled November check. Trajectory 0.91→0.97→0.98. Next: Jan-1 quarterly checkpoint (the rule decides).
+
+
+## UPDATE 2026-11-25: gate flips to PASS — 6-mo PF@c 1.00 (+0.3R, n=102), YTD +26.3R PF 1.22
+Knife-edge margin + January window roll disclosed. Champion STAYS BENCHED; Jan-1 checkpoint decides.
