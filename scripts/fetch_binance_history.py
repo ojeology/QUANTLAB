@@ -41,7 +41,7 @@ def month_rows(sym, y, m):
             zk = zipfile.ZipFile(io.BytesIO(kl)); name = zk.namelist()[0]
             kdf = pd.read_csv(zk.open(name), header=None)
             if not str(kdf.iloc[0, 0]).replace(".", "").replace("-", "").isdigit():
-                kdf = pd.read_csv(zf.open(name) if False else kdf)  # headered file
+                kdf = pd.read_csv(zk.open(name))  # headered file (current CDN layout); zk = klines zip (zf would be funding -> KeyError)
                 kdf = kdf.drop(0) if str(kdf.iloc[0, 4]).lower() == "close" else kdf
             for _, r in kdf.iterrows():
                 v = r.iloc[0]; s = str(v)

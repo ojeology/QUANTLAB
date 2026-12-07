@@ -20,9 +20,9 @@ signal = 5-day ΔOI ranks, L top / S bottom quartile, weekly rebalance; discover
 Kill-switch if 2023 fails. Monetization ladder: 2024–25 WF → 2026-H1 → (weakened) holdout.
 Blocker: P0.1 funding spine. Data ready: 24 coins × 1,004d metrics.
 
-## P2 — conditional reruns (only if a verdict sits near a boundary)
-- R115 corrected rerun (post P0.1): expected shift +2–6 pp APR (conservative bias removal). Holdout −17% cannot flip; expect verdict INCONCLUSIVE→REJECT clarity.
-- R116 OI-momentum full monetization only after P1 discovery passes.
+## P2 — conditional reruns (only if a verdict sits near a boundary) — ✅ DONE 2026-12-09 (corrected reruns executed)
+- ~~R115 corrected rerun: expected shift +2–6 pp APR (conservative bias removal). Holdout −17% cannot flip; expect verdict INCONCLUSIVE→REJECT clarity.~~ **OUTCOME (2026-12-09): prediction WRONG.** Cost-fix shift +5.1pp per-gross (inside bound) BUT holdout FLIPPED −33.6%→+34.4% APR via defect-propagation-through-SELECTION (corrected costs un-poison R3/R7 cells → WF picks flip R1-heavy→W7/Q8/R3-heavy → different holdout cells). Verdict logic: PROMISING BUT INCONCLUSIVE (maxDD −21.2% vs −20 gate; all else passes: boot P>0 100%, LOAO +45..+93% all-positive, holdout +8.7% equity). NOT in stack; window stays contaminated (corrected measurement ≠ fresh confirmation); path to candidacy = NEW pre-registered paper-forward window (operator decision pending). See quantlab_output/r115_r116_corrected_rerun.md.
+- ~~R116 OI-momentum~~ **OUTCOME: REJECT clarity achieved** — holdout −6.0% equity; B-family ALL 8 combos negative (−8..−38% APR) → closed stands, numerically clean. Family A (ls_top crowding) WF +46.5% but DD −32% (house-law fail) — not a candidate.
 
 ## P3 — standing operations
 - Champion (OKX 1H, frozen): recheck ~2026-11-01; re-eval end-2026. No config changes.

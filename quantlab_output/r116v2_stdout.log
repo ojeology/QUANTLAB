@@ -1,0 +1,41 @@
+universe: 24 coins with >=97% coverage on metrics+price: ['BTC', 'ETH', 'BNB', 'SOL', 'XRP', 'DOGE', 'ADA', 'LINK', 'LTC', 'AVAX', 'DOT', 'NEAR', 'APT', 'SUI', 'ATOM', 'FIL', 'INJ', 'ARB', 'OP', 'ETC', 'TRX', 'XLM', 'CRV', 'AAVE']
+==========================================================================
+R116v2 — H4 CROWDING | CORRECTED RERUN | cost-once + unified lev basis
+==========================================================================
+
+--- GRID on SELECTION REGION 2024-07 -> 2026-06 (net, 2x lev basis) ---
+A W= 7 Q=5 R=3: APR  +68.92%  Sharpe +1.87  maxDD  -28.7%
+A W= 7 Q=5 R=7: APR  +63.23%  Sharpe +1.71  maxDD  -33.3%
+A W= 7 Q=8 R=3: APR  +41.34%  Sharpe +1.50  maxDD  -29.7%
+A W= 7 Q=8 R=7: APR  +51.08%  Sharpe +1.80  maxDD  -21.6%
+A W=14 Q=5 R=3: APR  +66.73%  Sharpe +1.86  maxDD  -32.2%
+A W=14 Q=5 R=7: APR  +66.15%  Sharpe +1.81  maxDD  -27.4%
+A W=14 Q=8 R=3: APR  +49.56%  Sharpe +1.77  maxDD  -25.0%
+A W=14 Q=8 R=7: APR  +44.85%  Sharpe +1.60  maxDD  -28.3%
+B W= 7 Q=5 R=3: APR  -14.53%  Sharpe -0.38  maxDD  -56.4%
+B W= 7 Q=5 R=7: APR  -34.50%  Sharpe -0.83  maxDD  -62.5%
+B W= 7 Q=8 R=3: APR  -23.98%  Sharpe -0.79  maxDD  -54.9%
+B W= 7 Q=8 R=7: APR  -37.89%  Sharpe -1.22  maxDD  -60.9%
+B W=14 Q=5 R=3: APR  -33.30%  Sharpe -0.83  maxDD  -64.1%
+B W=14 Q=5 R=7: APR   -7.86%  Sharpe -0.19  maxDD  -59.8%
+B W=14 Q=8 R=3: APR  -24.30%  Sharpe -0.81  maxDD  -50.9%
+B W=14 Q=8 R=7: APR  -27.23%  Sharpe -0.88  maxDD  -59.6%
+
+WF picks: [('A/W14/Q5/R3', 8), ('A/W14/Q5/R7', 6), ('A/W14/Q8/R7', 4), ('A/W14/Q8/R3', 4), ('A/W7/Q5/R3', 2), ('B/W7/Q8/R3', 1), ('A/W7/Q8/R3', 1), ('A/W7/Q8/R7', 1)]
+WF-OOS 2024-07->2026-06: APR +46.46%  Sharpe +1.39  maxDD -32.1%
+HOLDOUT 2026-07->09    : APR -23.95%  equity -6.04%  maxDD -27.4%
+BOOTSTRAP CI95 (2x lev): [-2.1%, +89.3%]  P(mean>0)=97.0%  P(equity<60%)=2.8%
+LOAO APR: min APT +16.8% .. max AAVE +60.5%
+
+--- BENCHMARKS ---
+BTC B&H 2024-07->2026-09: +32.9% total
+cash 4% APR ref · R106 floor +5.4% APR ref · R115 corrected rerun: see r115v2 log
+
+--- PHASE 4: FEASIBILITY ---
+book legs=10  gross-notional floor $110  MIN VIABLE CAPITAL $72  trades/mo~100
+$  25: INFEASIBLE FOR SMALL ACCOUNT (implied gross lev 4.4x)
+$  50: INFEASIBLE FOR SMALL ACCOUNT (implied gross lev 2.2x)
+$ 100: FEASIBLE (implied gross lev 1.1x)
+$ 250: FEASIBLE (implied gross lev 0.4x)
+
+>>> VERDICT: FAILS AFTER COSTS
