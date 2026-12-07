@@ -61,3 +61,16 @@ TWO HONEST CAVEATS before anyone touches capital:
 RULING per the amended re-entry rule: the quarterly checkpoint (Jan-1) decides, NOT intramonth
 gate flips. Champion STAYS BENCHED at 0 capital. The checkpoint now arrives with the gate green —
 the best possible setup it has ever had.
+
+
+## RETEST — 2026-12-07 (December ritual): GATE READS 0.90 (-6.5R, n=99) — with a PROVENANCE ANOMALY, disclosed
+Data: all 73 parquets verified fresh through 2026-12-07 07:00 (refresh OK, 12s full pass).
+BUT the regenerated book (n=311) differs from the Nov-25 book (n=326) at the SAME asof
+(2026-11-25 14:00): the snapshot-restored parquet history is not byte-identical to the
+Nov-25 session's state. Same asof, different restored inputs -> gate 1.00 (Nov-25 state)
+vs 0.90 (today's state). 2026 YTD on today's book: +19.4R (n=198, PF@c 1.17).
+LESSON (goes straight into the audit trail): the kill-switch reading is sensitive to data-state
+provenance near the boundary — exactly the failure mode the Jan-1 runbook was built to remove
+(it self-refreshes and reads on the day). Window-roll context unchanged: 25 pre-Jul trades
+(-15.6R) still roll out through January. CHAMPION STAYS BENCHED either way — both readings
+bracket the gate, and the pre-registered rule says Jan-1 decides on ITS OWN fresh computation.

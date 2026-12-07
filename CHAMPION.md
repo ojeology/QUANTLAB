@@ -209,3 +209,6 @@ Scheduled November check. Trajectory 0.91→0.97→0.98. Next: Jan-1 quarterly c
 
 ## UPDATE 2026-11-25: gate flips to PASS — 6-mo PF@c 1.00 (+0.3R, n=102), YTD +26.3R PF 1.22
 Knife-edge margin + January window roll disclosed. Champion STAYS BENCHED; Jan-1 checkpoint decides.
+
+
+## UPDATE 2026-12-07: Dec ritual — gate 0.90 on restored-state data (vs 1.00 on Nov-25 state, same asof): PROVENANCE ANOMALY disclosed; parquets verified fresh; champion STAYS BENCHED; Jan-1 runbook (self-refreshing) is the authoritative read.

@@ -57,13 +57,16 @@ for f in sorted(glob.glob("quantlab_cache/daily/*_1D.csv")):
 now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 new = pd.DataFrame(rows + open_pos)
 new["logged_at"] = now
+new["entry_ts"] = new["entry_ts"].astype(str)          # normalize: log rows read back as strings
 if os.path.exists(LOG):
     old = pd.read_csv(LOG)
-    old = old[~old.entry_ts.isin(new.entry_ts) | (old.status != new.status.reindex(old.index, fill_value=""))]
+    old["entry_ts"] = old["entry_ts"].astype(str)
     out = pd.concat([old, new], ignore_index=True)
 else:
     out = new
-out = out.drop_duplicates(subset=["sym", "entry_ts", "status"], keep="last")
+# status precedence: an entry that resolved (EXITED) supersedes its stale OPEN row
+out["_pri"] = (out.status == "EXITED").astype(int)
+out = out.sort_values("_pri").drop_duplicates(subset=["sym", "entry_ts"], keep="last").drop(columns="_pri")
 out.to_csv(LOG, index=False)
 print(f"paper log: {len(out)} rows (logged_at {now})")
 if len(new):
